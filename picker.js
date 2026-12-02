@@ -374,6 +374,12 @@
   /* ---------- 启动 ---------- */
   function boot() {
     load();
+
+    // 线上没配代理时，音频一定取不到，先把话说清楚
+    var cfg = window.PICKER_CONFIG || {};
+    var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    if (!cfg.mediaApi && !local) $('#noProxy').hidden = false;
+
     fetch('catalog.json').then(function (r) { return r.json(); }).then(function (data) {
       CAT = data;
       CAT.albums.forEach(function (a) {

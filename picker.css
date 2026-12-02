@@ -68,6 +68,13 @@ button:disabled{opacity:.4;cursor:default}
 .pickbox input{accent-color:var(--acc);width:14px;height:14px}
 .song.picked .sname{color:var(--acc)}
 
+/* 未配置代理提示 */
+.banner{
+  margin:10px 14px 0;padding:9px 12px;border:1px solid #5a4a1f;border-radius:4px;
+  background:rgba(232,182,76,.07);color:#e8b64c;font-size:11.5px;line-height:1.6;
+}
+.banner code{background:rgba(255,255,255,.07);padding:0 4px;border-radius:2px;color:#f0d9a0}
+
 /* 底栏 */
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
   padding:8px 14px;background:rgba(11,12,14,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px);z-index:30}
