@@ -1,0 +1,15 @@
+{
+  "name": "siren-picker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "塞壬唱片年度十佳 · 选曲台：按年份/专辑试听，每年挑 10 首并标记预览切入点",
+  "type": "module",
+  "scripts": {
+    "start": "node server/serve.mjs",
+    "build:catalog": "node scripts/build-catalog.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

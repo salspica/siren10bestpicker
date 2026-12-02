@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>塞壬唱片 · 选曲台</title>
+<link rel="stylesheet" href="picker.css">
+</head>
+<body>
+
+<header class="hd">
+  <div class="hd-l">
+    <b>选曲台</b>
+    <span>塞壬唱片 2019—2026 · 每年挑 10 首，并标记预览切入点</span>
+  </div>
+  <div class="hd-r">
+    <label class="instToggle"><input type="checkbox" id="chkInst" checked> 隐藏伴奏</label>
+    <span id="total">0 / 80</span>
+    <button id="btnExport" disabled>导出名单</button>
+  </div>
+</header>
+
+<nav class="years" id="years"></nav>
+
+<main id="list"></main>
+
+<footer class="bar">
+  <div class="player">
+    <button id="btnPlay" class="play" disabled>▶</button>
+    <span class="t" id="tCur">0:00</span>
+    <input id="seek" type="range" min="0" max="1000" step="1" value="0" disabled>
+    <span class="t" id="tDur">0:00</span>
+  </div>
+  <div class="now" id="now">未在播放</div>
+  <div class="bar-r">
+    <button id="btnCap" class="ghost" disabled>设为切入点</button>
+    <span id="hint"></span>
+    <button id="btnReset" class="ghost">清空</button>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-in">
+    <h3>导出</h3>
+    <p id="exportInfo"></p>
+    <pre id="exportText"></pre>
+    <div class="modal-act">
+      <button id="btnCopy" class="ghost">复制 JSON</button>
+      <button id="btnCopyJs" class="ghost">复制 data.js 片段</button>
+      <button id="btnDownload">下载 selection.json</button>
+      <button id="btnClose" class="ghost">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="picker.js"></script>
+</body>
+</html>
